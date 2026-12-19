@@ -9,3 +9,31 @@
 .photo-frame .hero-photo{display:block;width:100%;height:auto;border-radius:17px}
 .photo-frame figcaption{text-align:center;color:#365b48;font-size:13px;padding:14px 4px 3px}
 @media(min-width:751px){.hero:has(.photo-frame){grid-template-columns:1.1fr 1fr;gap:32px}}
+
+.resource-section { margin-top: 24px; }
+.resource-section ul { padding-inline-start: 22px; }
+.resource-section li { margin-block: 8px; line-height: 1.5; }
+.resource-section a { color: #2e5e48; text-underline-offset: .18em; }
+.resource-section a:hover { color: #244f42; }
+
+.doomsday button { margin-top: 14px; }
+.january-plan { margin: 36px 0 42px; }
+.january-plan .section-heading { gap: 20px; flex-wrap: wrap; }
+.january-plan h2 { margin-top: 10px; }
+.plan-layout { display: grid; grid-template-columns: 1.6fr 1fr; border: 1px solid #dce3d6; border-radius: 16px; overflow: hidden; }
+.today-session { padding: 30px; background: #fffefa; }
+.today-session h3 { font-size: 25px; color: #365b48; }
+.plan-summary { padding: 30px; background: #e9eee3; }
+.plan-summary strong { font-size: 14px; color: #365b48; }
+.plan-summary progress { margin-top: 15px; height: 9px; }
+.week-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 18px; }
+.week-card { padding: 20px; background: white; border: 1px solid #e1e5df; border-radius: 13px; }
+.week-card p { font-size: 12px; margin-bottom: 0; }
+.text-button { background: transparent; color: #365b48; padding: 12px 0; text-decoration: underline; }
+dialog { border: 1px solid #dce3d6; border-radius: 18px; padding: 30px; width: min(520px, calc(100% - 32px)); max-height: 90vh; color: #202c37; background: #fffefa; }
+dialog::backdrop { background: #20382a80; }
+label { display: block; font-size: 13px; font-weight: 600; color: #365b48; margin: 16px 0 8px; }
+select, input[type="time"] { display: block; width: 100%; min-width: 0; padding: 12px; border: 1px solid #ccd7c5; border-radius: 8px; background: white; color: #283d31; font: inherit; font-size: 14px; }
+select:focus-visible, input:focus-visible { outline: 3px solid #9d6be5; outline-offset: 3px; }
+@media(max-width:900px) { .week-grid { grid-template-columns: repeat(2, 1fr); } }
+@media(max-width:600px) { .plan-layout, .week-grid { grid-template-columns: 1fr; } .today-session, .plan-summary { padding: 22px; } dialog { padding: 22px; } }
